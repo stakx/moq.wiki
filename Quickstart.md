@@ -46,7 +46,7 @@ mock.Setup(foo => foo.Submit(ref instance)).Returns(true);
 
 ```csharp
 mock.Setup(x => x.DoSomethingStringy(It.IsAny<string>()))
-		.Returns((string s) => s.ToLower());
+    .Returns((string s) => s.ToLower());
 // Multiple parameters overloads available
 ```
 
@@ -214,13 +214,13 @@ mock.Setup(foo => foo.Execute(It.IsAny<string>()))
 
 // alternate equivalent generic method syntax
 mock.Setup(foo => foo.Execute(It.IsAny<string>()))
-	.Returns(true)
-	.Callback<string>(s => calls.Add(s));
+    .Returns(true)
+    .Callback<string>(s => calls.Add(s));
 
 // access arguments for methods with multiple parameters
 mock.Setup(foo => foo.Execute(It.IsAny<int>(), It.IsAny<string>()))
-	.Returns(true)
-	.Callback<int, string>((i, s) => calls.Add(s));
+    .Returns(true)
+    .Callback<int, string>((i, s) => calls.Add(s));
 ```
 
 #### Callbacks can be specified before and after invocation: ####
