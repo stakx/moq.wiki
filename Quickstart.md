@@ -253,20 +253,20 @@ mock.Verify(foo => foo.Execute("ping"), Times.Never());
 #### Called a certain number of times:
 
 ```csharp
-// Method should never be called:
-mock.Verify(foo => foo.Execute("ping"), Times.Never());
-
-// Called at least...
+// At least...
 mock.Verify(foo => foo.Execute("ping"), Times.AtLeastOnce());
 mock.Verify(foo => foo.Execute("ping"), Times.AtLeast(3));
 
-// Called exactly...
+// Exactly...
 mock.Verify(foo => foo.Execute("ping"), Times.Once());
 mock.Verify(foo => foo.Execute("ping"), Times.Exactly(3));
 
-// Called at least...
-mock.Verify(foo => foo.Execute("ping"), Times.AtLeastOnce());
-mock.Verify(foo => foo.Execute("ping"), Times.AtLeast(3));
+// At most...
+mock.Verify(foo => foo.Execute("ping"), Times.AtMostOnce());
+mock.Verify(foo => foo.Execute("ping"), Times.AtMost(3));
+
+/// Between...
+mock.Verify(foo => foo.Execute("ping"), Times.Between(2, 4, Range.Inclusive));
 ```
 
 #### Verify getter invocation, regardless of value: ####
