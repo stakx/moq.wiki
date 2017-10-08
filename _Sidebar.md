@@ -21,19 +21,27 @@
 
 ## Methods
 
+### Static factory methods:
+
 * [`Mock.Of`](Mock-Of-method)
 * [`Mocks.Of`](Mocks-Of-method)
-* [`mock.Setup`](mock-Setup-verb)
-* [`mock.SetupGet`](mock-SetupGet-verb)
-* [`mock.SetupSequence`](mock-SetupSequence-veb)
-* [`mock.SetupSet`](mock-SetupSet-verb)
-* [`mock.Verifiable`](mock-Verifiable-verb)
-* [`mock.Verify`](mock-Verify-verb)
-* [`mock.VerifyAll`](mock-VerifyAll-verb)
-* [`setup.Callback`](setup-Callback-verb)
-* [`setup.CallbackAsync`](setup-CallbackAsync-verb)
-* [`setup.Raises`](setup-Raises-verb)
-* [`setup.Returns`](setup-Returns-verb)
-* [`setup.ReturnsAsync`](setup-ReturnsAsync-verb)
-* [`setup.Throws`](setup-Throws-verb)
-* [`setup.ThrowsAsync`](setup-ThrowsAsync-verb)
+
+### Methods on a mock:
+
+* [_`mock`_`.Setup`](mock-Setup-verb)
+* [_`mock`_`.SetupGet`](mock-SetupGet-verb)
+* [_`mock`_`.SetupSequence`](mock-SetupSequence-veb)
+* [_`mock`_`.SetupSet`](mock-SetupSet-verb)
+* [_`mock`_`.Verifiable`](mock-Verifiable-verb)
+* [_`mock`_`.Verify`](mock-Verify-verb)
+* [_`mock`_`.VerifyAll`](mock-VerifyAll-verb)
+
+### Methods on a setup:
+
+* [_`setup`_`.Callback`](setup-Callback-verb)
+* [_`setup`_`.CallbackAsync`](setup-CallbackAsync-verb)
+* [_`setup`_`.Raises`](setup-Raises-verb)
+* [_`setup`_`.Returns`](setup-Returns-verb)
+* [_`setup`_`.ReturnsAsync`](setup-ReturnsAsync-verb)
+* [_`setup`_`.Throws`](setup-Throws-verb)
+* [_`setup`_`.ThrowsAsync`](setup-ThrowsAsync-verb)
