@@ -14,7 +14,7 @@
 ## Classes
 
 * [`Mock`](Mock-class)
-* [`Mock<T>`](Mock-T-class)
+* [`Mock<T>`](Mock\<T\>-class)
 * [`Mocks`](Mocks-class)
 * [`MockSequence`](MockSequence-class)
 * [`MockRepository<T>`](MockRepository-T-class)
