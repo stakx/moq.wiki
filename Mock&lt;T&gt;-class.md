@@ -1,0 +1,1 @@
+`Mock<T>` is the fundamental type of the Moq library. It represents a mocked object of type `T`.
